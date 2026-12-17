@@ -7,7 +7,7 @@
 |---|---|
 | **Student** | `Janvi` |
 | **Student ID** | `GH1038727` |
-| **Video demonstration** | `https://drive.google.com/file/d/1bd1a37x2ZMQkA9I28VABiaJpm01dOibF/view?usp=drive_link` |
+| **Video demonstration** | [Watch Video Demonstration](https://drive.google.com/file/d/1bd1a37x2ZMQkA9I28VABiaJpm01dOibF/view?usp=drive_link) |
 | **Dataset** | [UK Housing Prices Paid (Kaggle)](https://www.kaggle.com/hm-land-registry/uk-housing-prices-paid) |
 | **Main notebook** | [`[JANVI 2 B142 Data Integration.ipynb](JANVI%202%20B142%20Data%20Integration.ipynb) |`]
 ---
